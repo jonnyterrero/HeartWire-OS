@@ -1,9 +1,15 @@
 # Biomedical Instrumentation — Claude Upload Pack
 
-Upload **every** `.md` file in this folder into your Claude Project knowledge.
-Do **not** upload the PDFs to Claude if Project file limits are tight — these Markdown chunks contain the extracted text.
+Upload the `.md` files in this folder into your Claude Project knowledge.
+Do **not** upload raw full-size PDFs to Claude if Project capacity is tight — these Markdown files strip images, headers/footers, and formatting bloat to minimize token usage.
 
 ## Files
+
+### Biomedical Device Technology: Principles and Design (Chan, 3rd Edition)
+
+- Compressed PDF (Git LFS): `resources/University books/Biomedical_Device_Technology_Chan_3rd_Ed.pdf` (13.29 MB, 913 pages, down from 27.31 MB — 51.3% smaller; local copy in `pdfs/`)
+- Claude Core Markdown:
+  - `Biomedical_Device_Technology_Chan_3rd_Ed_claude.md` (1,352,156 bytes / ~336K tokens — Parts I–IV, Chapters 1–38 + Appendices A-1 to A-4; omits front matter, images, review Q&A, and index to minimize Claude Project capacity)
 
 ### Biomedical Instrumentation Notes
 
